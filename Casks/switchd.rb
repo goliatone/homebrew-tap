@@ -7,25 +7,25 @@ cask "switchd" do
     end
   end
 
-  version "0.8.3"
+  version "0.9.0"
 
   on_macos do
     on_arm do
-      sha256 "56f0b09a223cf26e2e2369a6ebe758adc3b95ba2d6d4df6daf6d0c349ffdd206"
+      sha256 "33e41732d5c807c87de16bd51203f1884d73cda1949e4a27124e550bf0fc27e7"
       url "https://github.com/goliatone/switchboard-hub/releases/download/v#{version}/switchd_Darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "5500b977085b28aaf7022b8d66d924db2b6dcc5870739f2f098ed50faf03d146"
+      sha256 "b169155e305a0c2ca2d3b286a4ec02776648a541effe573bce03354b758b478f"
       url "https://github.com/goliatone/switchboard-hub/releases/download/v#{version}/switchd_Darwin_x86_64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "47dc3f21284a2bad662ef6acede825e50d9bf3f62a852e9c58a2745acefad037"
+      sha256 "0b2fdc67b84bde5cc7c98f6f358c831bea13e4289d4e89898bcca283db378286"
       url "https://github.com/goliatone/switchboard-hub/releases/download/v#{version}/switchd_Linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "c63f76263d1bcce5442f73271cc8b2feee2c63475a5ab9c965c77ec29399dd8e"
+      sha256 "7132da8e61d861fc39a66287a187749703104110a5d1a8c04a06cfec1f662397"
       url "https://github.com/goliatone/switchboard-hub/releases/download/v#{version}/switchd_Linux_x86_64.tar.gz"
     end
   end
@@ -40,7 +40,7 @@ cask "switchd" do
 
   binary "switchd"
 
-  # No zap stanza required
+  zap :not_required
 
   caveats <<~EOS
     The Homebrew cask installs the canonical `switchd` command only.
