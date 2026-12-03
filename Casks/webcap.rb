@@ -7,25 +7,25 @@ cask "webcap" do
     end
   end
 
-  version "0.9.2"
+  version "0.10.0"
 
   on_macos do
     on_arm do
-      sha256 "4e22048fd99b0ac43569e6958f7bc777e5dfc02a710ed59c3c2b4946900407f1"
+      sha256 "1cde5a3ec49d9720a0c6952953d9565092afbe3adc0368f50936dd59ca42da13"
       url "https://github.com/goliatone/webcap/releases/download/v#{version}/webcap_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "9e754308f245506dd9d63296cec691e986f7275a7af45a0944ac8d4411894f13"
+      sha256 "6411e9edc534ca943d0e892156ad139f6ab8874b31eda75c5218ec451164fca7"
       url "https://github.com/goliatone/webcap/releases/download/v#{version}/webcap_#{version}_darwin_x86_64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "293e36306cb2541eef8b0000bbaff89a0285255fd1cbdb31a1353a4f1560b4dc"
+      sha256 "8aa7a5d8bbf735c6e86cff3b8247820cc4c50a85a38740eee63a993f60f2239e"
       url "https://github.com/goliatone/webcap/releases/download/v#{version}/webcap_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "fdca836a66d5c2507535c272de3466b61fa516f7a83421fab7acc72caeeb6ed8"
+      sha256 "5fa14327e9008a6dc76b1b503c92e992b7e2b9e4480b879800004e1faf275c61"
       url "https://github.com/goliatone/webcap/releases/download/v#{version}/webcap_#{version}_linux_x86_64.tar.gz"
     end
   end
@@ -40,5 +40,5 @@ cask "webcap" do
 
   binary "webcap"
 
-  # No zap stanza required
+  zap :not_required
 end
