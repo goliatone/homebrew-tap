@@ -1,6 +1,6 @@
 cask "piperd" do
-  version "0.0.1"
-  sha256 "61e732c39b9c0b81365b54e92c0944e3df36d67c12b841e1018e69b1410aa100"
+  version "0.0.3"
+  sha256 "782e4ee9a04b3da8357709f17f32fe8e9328b9825dac8348b2af3f4c0665ca98"
 
   url "https://github.com/goliatone/piperd-releases/releases/download/v#{version}/piperd-#{version}-darwin-arm64.dmg"
   name "Piperd"
