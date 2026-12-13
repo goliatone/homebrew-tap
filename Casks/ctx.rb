@@ -4,15 +4,15 @@ cask "ctx" do
     depends_on macos: :ventura
   end
 
-  version "0.6.5"
+  version "0.7.0"
 
   on_macos do
     on_arm do
-      sha256 "3120ebde517698ed880d07698c312bd6f9f047136c26b5da5952e9f55364f3e8"
+      sha256 "930dbb5a45c720f70a5eb1a6115a09f6db40492e60f726af2c5d64ffa93660b1"
       url "https://github.com/goliatone/ctx-releases/releases/download/v#{version}/ctx_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "293d60b1c9a774f79ba8ad99476c2acf866c943404d421484724352682f7e2b3"
+      sha256 "5bb87d473901eb91a68bf2bf91d8522313b4618051010af3f5c87a6ccb96ddcf"
       url "https://github.com/goliatone/ctx-releases/releases/download/v#{version}/ctx_#{version}_darwin_x86_64.tar.gz"
     end
   end
