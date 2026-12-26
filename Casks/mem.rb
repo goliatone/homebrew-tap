@@ -4,15 +4,15 @@ cask "mem" do
     depends_on macos: :ventura
   end
 
-  version "0.9.3"
+  version "0.9.4"
 
   on_macos do
     on_arm do
-      sha256 "805d9f05a0b5b1b52114faf7ebf1930d73029940fb32874a522648eb0ef9a64d"
+      sha256 "09a6e5b185ddd666e6a2fc889e9e7a5b4098d44f741c4e43ec54c5a78f02265d"
       url "https://github.com/goliatone/ctx-releases/releases/download/v#{version}/mem_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "0331ebd20d9c20b73768a2b5240aad99f554ef0f8231d987d0441261d43187bb"
+      sha256 "6fabb9b357f2955a565d249c751d23d05db6d9e22955877c783b6c07532aa9ad"
       url "https://github.com/goliatone/ctx-releases/releases/download/v#{version}/mem_#{version}_darwin_x86_64.tar.gz"
     end
   end
